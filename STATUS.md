@@ -53,8 +53,9 @@ terlalu umum, kurang detail konkret.
 ## Repo — TERVERIFIKASI
 
 - Repo: https://github.com/rismzz/u-pucuys-vibe-check-d15fe71b
-- Commit kode: 1c342cfb4502e2a849ff4d92b3113b3957100049 = remote HEAD
-  (verifikasi lokal builder; STATUS.md menyusul di commit berikut).
+- Commit kode: 1c342cfb4502e2a849ff4d92b3113b3957100049; HEAD final
+  (termasuk STATUS.md): fff365e3b05a182a0634d457ab53fdd3bef862d4
+  = remote HEAD (verifikasi lokal builder).
 - PUBLIC, About terverifikasi: homepage
   https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b
   + topic makefun + deskripsi.
